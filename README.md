@@ -5,6 +5,8 @@
 
 > **Point it at a target, approve the plan, get a passing test suite back.**
 
+> 🇻🇳 **Hướng dẫn cài đặt & sử dụng bằng tiếng Việt:** [`docs/HUONG-DAN-SU-DUNG.md`](docs/HUONG-DAN-SU-DUNG.md)
+
 An open-source AI test agent for **web**, **Electron desktop**, **REST API**, and
 **mobile** targets. Grounded on your project's existing requirements, manual test
 cases, and business rules, it **proposes a test pipeline, lets you confirm it,
